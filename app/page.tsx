@@ -43,7 +43,7 @@ export default function Home() {
         <div className="feature-grid">{features.map((feature) => <article className="feature" key={feature.title}><span>{feature.icon}</span><h3>{feature.title}</h3><p>{feature.text}</p></article>)}</div>
       </section>
 
-      <footer className="footer wrap"><a className="brand" href="#home"><span className="brand-mark">S</span> StudyHub</a><p>Make room for better learning.</p><span>© {new Date().getFullYear()} StudyHub</span></footer>
+      <footer className="footer wrap"><a className="brand" href="#home"><span className="brand-mark">S</span> StudyHub</a><p>Make room for better learning.</p><span>© {2026} StudyHub</span></footer>
     </main>
   );
 }
